@@ -461,11 +461,14 @@ web applications, AI projects and development work.
 
 ## Contribution Snake
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bhavyagp/bhavyagp/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bhavyagp/bhavyagp/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/bhavyagp/bhavyagp/output/github-snake.svg" style="width: 100%;" />
-</picture>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/harshkunpara/harshkunpara/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/harshkunpara/harshkunpara/output/github-snake.svg" />
+    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/harshkunpara/harshkunpara/output/github-snake.svg" width="100%" />
+  </picture>
+</p>
+
 
 ---
 
