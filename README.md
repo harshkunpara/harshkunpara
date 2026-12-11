@@ -262,7 +262,7 @@ web applications, AI projects and development work.
 ### Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,php" />
+  <img src="https://skillicons.dev/icons?i=nodejs,php,spring" />
 </p>
 
 ### Databases & Backend Services
@@ -274,7 +274,7 @@ web applications, AI projects and development work.
 ### Development Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,docker" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,figma,docker,idea" />
 </p>
 
 ### Deployment
